@@ -1,0 +1,1 @@
+Bem vindo ao projeto WorkApp, este é o repositório do front end da aplicação, a aplicação consiste em facilitar a comunicação entre prestadores de serviços e consumidores
